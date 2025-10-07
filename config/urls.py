@@ -21,12 +21,12 @@ urlpatterns = [
     # Django admin
     path('admin/', admin.site.urls),
 
-    # User management (login, logout, password reset, etc.)
-    path('accounts/', include('django.contrib.auth.urls')),
+    # User management 
+    path('accounts/', include('allauth.urls')),
 
     # Local apps
     path('accounts/', include('accounts.urls')),
-    path('', include('pages.urls')),   # 👈 home page lives here
+    path('', include('pages.urls')),   # home page lives here
 ]
 
 
