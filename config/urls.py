@@ -27,6 +27,7 @@ urlpatterns = [
     # Local apps
     path('accounts/', include('accounts.urls')),
     path('', include('pages.urls')),   # home page lives here
+    path('books/', include('books.urls')),
 ]
 
 
