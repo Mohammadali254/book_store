@@ -183,3 +183,5 @@ LOGIN_REDIRECT_URL = 'home'
 ACCOUNT_LOGOUT_REDIRECT = 'home' # new 
 
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend' # new
+
+DEFAULT_FROM_EMAIL = 'admin@djangobookstore.com'
